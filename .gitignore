@@ -1,0 +1,21 @@
+# Teamwork agent internal state (NEVER commit to public repo)
+.agents/
+
+# Node & Python caches / artifacts
+node_modules/
+test-artifacts/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs
+*.log
